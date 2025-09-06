@@ -1,2 +1,2 @@
-# ConvMixer-
+# ConvMixer
 ConvMixerという論文の実装。この論文はAttention all you need?というvitやtransformer構造の元祖の論文に対する皮肉敵対位置の論文。歴史的インパクトは中～小で設計のミニマリズムなどから今回の学習に適切と判断した。
